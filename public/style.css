@@ -1,0 +1,66 @@
+/* public/style.css */
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    margin: 20px;
+    padding: 20px;
+    color: #212529;
+}
+
+/* Navbar Styling */
+nav {
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: #0d6efd; /* Standard Link Blue */
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* The Active Link (Home) matches the black/bold look in your image */
+nav a.active {
+    color: #000;
+    font-weight: bold;
+    text-decoration: none; 
+}
+
+/* The Grey Box (Jumbotron) from your screenshot */
+.jumbotron {
+    background-color: #e9ecef; /* Light grey background */
+    padding: 4rem 2rem;        /* Large internal spacing */
+    border-radius: 0.3rem;     /* Slightly rounded corners */
+    margin-bottom: 2rem;
+}
+
+.jumbotron h1 {
+    font-size: 2.5rem;
+    font-weight: 500;
+    margin: 0;
+}
+
+/* Footer Styling */
+footer {
+    text-align: center;
+    margin-top: 50px;
+    color: #6c757d; /* Muted grey text */
+    font-size: 0.9rem;
+}
+
+ul {
+background-color: #cfa6f8; /* Light grey background */
+    padding: 4rem 2rem;        /* Large internal spacing */
+    border-radius: 0.3rem;     /* Slightly rounded corners */
+    margin-bottom: 2rem;
+}
+
+h2 {
+    background-color: #a8d4ff; /* Light grey background */
+    padding: 4rem 2rem;        /* Large internal spacing */
+    border-radius: 0.3rem;     /* Slightly rounded corners */
+    margin-bottom: 2rem;
+}
